@@ -1,0 +1,90 @@
+.page { padding-top: var(--nav-height); }
+
+.hero {
+  position: relative;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.heroImg { object-fit: cover; }
+.heroOverlay { position: absolute; inset: 0; background: rgba(26,26,26,0.55); }
+.heroContent { position: relative; z-index: 1; text-align: center; }
+.heroLabel {
+  font-family: var(--font-accent);
+  font-size: var(--fs-label);
+  letter-spacing: var(--ls-widest);
+  text-transform: uppercase;
+  color: var(--color-gold);
+  display: block;
+  margin-bottom: var(--space-md);
+}
+.heroTitle { font-size: var(--fs-h1); color: white; max-width: 600px; }
+
+/* Story */
+.storyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+.storyImage { position: relative; height: 500px; border-radius: var(--radius-lg); overflow: hidden; }
+.storyContent h2 {
+  font-size: var(--fs-h2);
+  max-width: 440px;
+}
+.storyContent p {
+  color: var(--color-warm-gray);
+  line-height: var(--lh-relaxed);
+}
+
+/* Services */
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-xl);
+}
+.serviceCard {
+  padding: var(--space-2xl) var(--space-xl);
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  transition: all 0.4s var(--ease-smooth);
+}
+.serviceCard:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+.serviceIcon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-gold-muted);
+  border-radius: var(--radius-full);
+  color: var(--color-gold);
+}
+.serviceTitle {
+  font-family: var(--font-heading);
+  font-size: var(--fs-h4);
+  margin-bottom: var(--space-sm);
+}
+.serviceDesc {
+  font-size: var(--fs-small);
+  color: var(--color-warm-gray);
+  line-height: var(--lh-relaxed);
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .storyGrid { grid-template-columns: 1fr; gap: var(--space-2xl); }
+  .storyImage { height: 350px; }
+  .servicesGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 479px) {
+  .servicesGrid { grid-template-columns: 1fr; }
+  .hero { height: 300px; }
+}

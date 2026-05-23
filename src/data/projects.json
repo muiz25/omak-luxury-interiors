@@ -1,0 +1,96 @@
+{
+  "projects": [
+    {
+      "id": "proj_001",
+      "title": "Modern Penthouse Transformation",
+      "slug": "modern-penthouse-transformation",
+      "type": "Residential",
+      "location": "Victoria Island, Lagos",
+      "beforeImage": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
+        "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=800&q=80"
+      ],
+      "description": "A complete transformation of a 320 sqm penthouse apartment. We replaced dated furnishings with a curated collection of contemporary pieces, creating an open-plan living space that maximizes the panoramic city views while maintaining intimate comfort zones for family life.",
+      "completionDate": "2025-11",
+      "featured": true
+    },
+    {
+      "id": "proj_002",
+      "title": "Executive Office Suite Redesign",
+      "slug": "executive-office-suite-redesign",
+      "type": "Commercial",
+      "location": "Ikoyi, Lagos",
+      "beforeImage": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d?w=800&q=80",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
+      ],
+      "description": "A prestigious law firm commissioned us to redesign their 500 sqm executive floor. We introduced custom walnut desks, ergonomic leather seating, and bespoke shelving systems that project authority while fostering productivity. The reception area features our signature marble console and curated art pieces.",
+      "completionDate": "2025-08",
+      "featured": true
+    },
+    {
+      "id": "proj_003",
+      "title": "Coastal Villa Living Spaces",
+      "slug": "coastal-villa-living-spaces",
+      "type": "Residential",
+      "location": "Lekki, Lagos",
+      "beforeImage": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=800&q=80",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80"
+      ],
+      "description": "This beachfront villa required furniture that could withstand the coastal environment without sacrificing luxury. We specified marine-grade teak outdoor pieces, weather-resistant performance fabrics, and introduced a palette of ocean blues and sandy neutrals that echo the surrounding landscape.",
+      "completionDate": "2026-01",
+      "featured": true
+    },
+    {
+      "id": "proj_004",
+      "title": "Boutique Hotel Lobby & Lounge",
+      "slug": "boutique-hotel-lobby-lounge",
+      "type": "Hospitality",
+      "location": "Abuja, FCT",
+      "beforeImage": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80"
+      ],
+      "description": "We furnished the public areas of a 40-room boutique hotel, creating an atmosphere that wows guests from the moment they step through the door. Custom velvet sofas, brass accent tables, and statement lighting transform the lobby into a social destination rather than a mere throughway.",
+      "completionDate": "2025-06",
+      "featured": true
+    },
+    {
+      "id": "proj_005",
+      "title": "Contemporary Family Home",
+      "slug": "contemporary-family-home",
+      "type": "Residential",
+      "location": "Osogbo, Osun State",
+      "beforeImage": "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1600210491369-e753d80a41f3?w=800&q=80",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1616137466211-f736a1f48b80?w=800&q=80"
+      ],
+      "description": "A young family commissioned a complete home furnishing project for their newly built 5-bedroom residence. We balanced kid-friendly durability with sophisticated aesthetics, using stain-resistant performance fabrics, rounded-edge furniture, and playful accent pieces that grow with the family.",
+      "completionDate": "2026-03",
+      "featured": false
+    },
+    {
+      "id": "proj_006",
+      "title": "Private Dining & Entertainment Wing",
+      "slug": "private-dining-entertainment-wing",
+      "type": "Residential",
+      "location": "Banana Island, Lagos",
+      "beforeImage": "https://images.unsplash.com/photo-1560440021-33f9b867899d?w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1600585152915-d208bec867a1?w=800&q=80",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=800&q=80"
+      ],
+      "description": "This project focused on creating the ultimate entertaining space within a luxury residence. We installed a 12-seater Nero Marquina marble dining table, a custom bar with backlit onyx countertop, and a cinema lounge with Italian leather recliners. Every element was designed to impress and delight the homeowner's guests.",
+      "completionDate": "2025-12",
+      "featured": true
+    }
+  ]
+}

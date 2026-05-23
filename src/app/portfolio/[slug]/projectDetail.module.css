@@ -1,0 +1,49 @@
+.page { padding-top: calc(var(--nav-height) + var(--space-xl)); padding-bottom: var(--space-4xl); }
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: var(--fs-small);
+  color: var(--color-warm-gray);
+  margin-bottom: var(--space-2xl);
+  transition: color 0.3s ease;
+}
+.back:hover { color: var(--color-gold); }
+
+.header { margin-bottom: var(--space-2xl); }
+.type { font-size: var(--fs-label); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wider); text-transform: uppercase; color: var(--color-gold); display: block; margin-bottom: var(--space-sm); }
+.title { font-size: var(--fs-h1); margin-bottom: var(--space-md); }
+.meta { display: flex; gap: var(--space-xl); font-size: var(--fs-small); color: var(--color-warm-gray); }
+.meta span { display: flex; align-items: center; gap: var(--space-xs); }
+.meta svg { color: var(--color-gold); }
+
+.comparison { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-lg); margin-bottom: var(--space-2xl); }
+.comparisonItem { position: relative; }
+.compLabel {
+  display: inline-block;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-wider);
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+  margin-bottom: var(--space-sm);
+  padding: var(--space-2xs) var(--space-sm);
+  background: var(--color-beige);
+  border-radius: var(--radius-sm);
+}
+.compImage { position: relative; aspect-ratio: 16/10; border-radius: var(--radius-lg); overflow: hidden; }
+
+.description { max-width: 800px; margin-bottom: var(--space-2xl); }
+.description h2 { font-size: var(--fs-h3); margin-bottom: var(--space-md); }
+.description p { color: var(--color-warm-gray); line-height: var(--lh-relaxed); }
+
+.gallery { margin-top: var(--space-xl); }
+.gallery h2 { font-size: var(--fs-h3); margin-bottom: var(--space-lg); }
+.galleryGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-md); }
+.galleryItem { position: relative; aspect-ratio: 16/10; border-radius: var(--radius-lg); overflow: hidden; }
+
+@media (max-width: 768px) {
+  .comparison { grid-template-columns: 1fr; }
+  .galleryGrid { grid-template-columns: 1fr; }
+}

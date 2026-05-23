@@ -1,0 +1,121 @@
+.section {
+  background: var(--color-white);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+.card {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  animation: fadeInUp 0.6s var(--ease-smooth) both;
+}
+
+.imageWrap {
+  position: absolute;
+  inset: 0;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-smooth);
+}
+
+.card:hover .image {
+  transform: scale(1.08);
+}
+
+.cardOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 40%,
+    rgba(26, 26, 26, 0.7) 100%
+  );
+  transition: all 0.5s ease;
+}
+
+.card:hover .cardOverlay {
+  background: linear-gradient(
+    180deg,
+    rgba(26, 26, 26, 0.1) 0%,
+    rgba(26, 26, 26, 0.8) 100%
+  );
+}
+
+.cardContent {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: var(--space-lg);
+  z-index: 1;
+}
+
+.cardTitle {
+  font-family: var(--font-heading);
+  font-size: var(--fs-h4);
+  font-weight: var(--fw-medium);
+  color: white;
+  margin-bottom: var(--space-2xs);
+}
+
+.cardCount {
+  font-size: var(--fs-small);
+  color: var(--color-gold-light);
+  letter-spacing: var(--ls-wide);
+}
+
+.cardArrow {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  border-radius: 50%;
+  color: white;
+  opacity: 0;
+  transform: translate(-8px, 8px);
+  transition: all 0.4s var(--ease-smooth);
+  z-index: 1;
+}
+
+.card:hover .cardArrow {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 479px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm);
+  }
+  .card {
+    aspect-ratio: 2 / 3;
+  }
+  .cardContent {
+    padding: var(--space-md);
+  }
+  .cardTitle {
+    font-size: 1rem;
+  }
+}

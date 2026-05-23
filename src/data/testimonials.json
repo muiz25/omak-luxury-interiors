@@ -1,0 +1,84 @@
+{
+  "testimonials": [
+    {
+      "id": "test_001",
+      "clientName": "Adaeze Okonkwo",
+      "clientTitle": "Homeowner, Victoria Island",
+      "profileImage": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=200&q=80",
+      "rating": 5,
+      "reviewText": "OMAK Luxury Interiors transformed our penthouse beyond anything we imagined. The attention to detail was extraordinary — from the custom marble table that took three months to source, to the perfectly matched velvet drapery. Our home now feels like a five-star hotel, and every guest asks who furnished it.",
+      "projectRef": "proj_001",
+      "featured": true
+    },
+    {
+      "id": "test_002",
+      "clientName": "Chukwuemeka Adesanya",
+      "clientTitle": "Managing Partner, Adesanya & Co.",
+      "profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80",
+      "rating": 5,
+      "reviewText": "We needed an office that projects confidence and authority to our clients. OMAK delivered exactly that. The executive suite redesign has received countless compliments from clients and partners. It was an investment that continues to pay dividends in our firm's image.",
+      "projectRef": "proj_002",
+      "featured": true
+    },
+    {
+      "id": "test_003",
+      "clientName": "Folake Ibrahim",
+      "clientTitle": "Interior Design Enthusiast, Lekki",
+      "profileImage": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
+      "rating": 5,
+      "reviewText": "As someone who is very particular about design, I was impressed by OMAK's ability to translate my vision into reality. They didn't just sell me furniture — they understood my lifestyle and curated pieces that work harmoniously together. The quality is truly exceptional.",
+      "projectRef": null,
+      "featured": true
+    },
+    {
+      "id": "test_004",
+      "clientName": "Babajide Olatunde",
+      "clientTitle": "CEO, Olatunde Hospitality Group",
+      "profileImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80",
+      "rating": 5,
+      "reviewText": "OMAK furnished three floors of our boutique hotel in Abuja, and the results speak for themselves. Guest satisfaction scores in ambiance increased by 40% after the renovation. Their team handled the entire project with professionalism and delivered ahead of schedule.",
+      "projectRef": "proj_004",
+      "featured": true
+    },
+    {
+      "id": "test_005",
+      "clientName": "Ngozi Eze",
+      "clientTitle": "Architect, Osogbo",
+      "profileImage": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&q=80",
+      "rating": 4,
+      "reviewText": "I regularly recommend OMAK to my architectural clients. Their furniture quality is consistent, their pricing is transparent, and they understand spatial design. The Serene Platform Bed I purchased for my own home is the best sleep investment I've ever made.",
+      "projectRef": null,
+      "featured": true
+    },
+    {
+      "id": "test_006",
+      "clientName": "Emeka & Chioma Nwosu",
+      "clientTitle": "Young Family, Osogbo",
+      "profileImage": "https://images.unsplash.com/photo-1529232356377-57971f020a94?w=200&q=80",
+      "rating": 5,
+      "reviewText": "When we built our dream home, we knew the furniture had to match. OMAK helped us furnish all five bedrooms, the living areas, and even the outdoor terrace. They were patient with our evolving vision and the end result exceeded every expectation. Our children love their spaces too.",
+      "projectRef": "proj_005",
+      "featured": false
+    },
+    {
+      "id": "test_007",
+      "clientName": "Aisha Mohammed",
+      "clientTitle": "Real Estate Developer, Abuja",
+      "profileImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80",
+      "rating": 5,
+      "reviewText": "We've used OMAK for staging three luxury properties, and each time the homes sold faster than unstaged comparable units. Their understanding of what appeals to high-net-worth buyers is unmatched. They're now our exclusive furniture partner for all premium developments.",
+      "projectRef": null,
+      "featured": true
+    },
+    {
+      "id": "test_008",
+      "clientName": "Olumide Adewale",
+      "clientTitle": "Art Collector, Banana Island",
+      "profileImage": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80",
+      "rating": 5,
+      "reviewText": "The entertainment wing OMAK designed for my residence is nothing short of spectacular. The Nero Marquina dining table is a conversation starter at every dinner party. Their team's ability to source rare materials and execute custom designs sets them apart from every other furniture house in Nigeria.",
+      "projectRef": "proj_006",
+      "featured": true
+    }
+  ]
+}
